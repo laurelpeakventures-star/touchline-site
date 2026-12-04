@@ -9,6 +9,8 @@ EMAIL;TYPE=INTERNET,WORK,pref:dan@touchlinecc.com
 URL;TYPE=WORK:https://touchlinecc.com
 item1.URL:https://www.linkedin.com/in/dan-fernandez-31920732/
 item1.X-ABLabel:LinkedIn
+item2.URL:https://touchlinecc.com/book/
+item2.X-ABLabel:Book a time
 NOTE:CliftonStrengths top 5: Maximizer\, Relator\, Communication\, Competit
  ion\, Adaptability
 PHOTO;ENCODING=b;TYPE=PNG:iVBORw0KGgoAAAANSUhEUgAAAPAAAADwCAYAAAA+VemSAAAQA
